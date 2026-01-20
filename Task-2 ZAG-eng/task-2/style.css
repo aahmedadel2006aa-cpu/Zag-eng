@@ -1,0 +1,450 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#header {
+    background-color: rgb(249, 246, 246);
+    padding: 15px 40px;
+}
+
+
+.logo-area {
+    display: flex;
+    gap: 5px;
+}
+
+
+.first {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 0 15px;
+}
+
+.button .btn1 {
+    padding: 10px 20px;
+    border: none;
+    background: none;
+    color: rgb(19, 134, 19);
+}
+
+.button .btn2 {
+    background-color: rgb(34, 158, 34);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+}
+
+
+
+
+.button .btn2:hover{
+  background-color: rgb(27, 117, 18);
+}
+
+
+#header nav a:hover{
+color: rgb(10, 213, 10);
+}
+
+/* ===================================================== */
+
+
+
+
+
+
+.Lessons {
+    background-color: rgb(249, 246, 246);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.des h1 {
+    font-size: 40px;
+}
+
+.des .from {
+    color: rgb(31, 135, 31);
+    display: block; 
+}
+
+.ps {
+    color: gray;
+}
+
+.last {
+    background-color: rgb(37, 151, 37);
+    color: white;
+    border: none;
+    padding: 14px 27px;
+    border-radius: 4px;
+}
+
+
+
+.last:hover{
+  background-color: rgb(9, 97, 9);
+}
+/* ============================================ */
+
+
+
+.title-center {
+    text-align: center;
+    color: rgb(66, 64, 64);
+    margin-top: 50px;
+}
+
+.text-center {
+    text-align: center;
+    color: rgb(131, 124, 124);
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 50px 0;
+}
+
+.logos:hover{
+  color: green;
+}
+/* =========================================== */
+
+
+
+
+
+
+.boxs {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.box {
+    width: 280px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(19, 8, 8, 0.05); 
+}
+
+
+.box p{
+color: gray;
+}
+
+
+
+
+/*======================================================== */
+
+
+
+
+
+.unseen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px; 
+  padding: 80px 100px;
+}
+
+.image img {
+  width: 280px; 
+  
+}
+
+.text {
+  max-width: 500px;
+  text-align: left;
+}
+
+
+.text p {
+  color: gray;
+    line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.text button {
+  background-color: rgb(40, 188, 40); 
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 5px;
+}
+
+.text button:hover {
+  background-color: rgb(49, 168, 49); 
+}
+
+
+
+
+
+/* ===================================================== */
+
+
+
+
+
+
+
+
+.design {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 80px 100px;
+  width: 80%;
+}
+
+.image img {
+  width: 280px;
+  height: auto;
+}
+
+.text2 {
+  max-width: 450px;
+  text-align: left;
+}
+
+
+.text2 p {
+  color: gray;
+  font-size: 15px;
+    line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.text2 button {
+  background-color: rgb(35, 199, 35);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 5px;
+}
+
+.text2 button:hover {
+  background-color: green;
+}
+
+
+
+
+/* ================================================= */
+
+
+
+
+
+
+
+
+.tesla-section {
+  padding: 50px 70px;
+  background-color: rgba(229, 227, 227, 0.484);
+}
+
+.container {
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+
+.tesla-image img {
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.tesla-text {
+  max-width: 750px;
+}
+
+.tesla-text p {
+  line-height: 1.6;
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.name {
+  color: rgb(25, 147, 25); 
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.job {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+.clients {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.clients img {
+  width: 35px;
+
+}
+
+
+.clients a {
+  color: rgb(74, 193, 74);
+  text-decoration: none;
+  margin-left: 14px;
+}
+
+
+
+
+
+
+
+
+/* ============================================ */
+
+
+
+
+#pellent{
+  margin-top: 30px;
+  padding-top :20px ;
+  background-color: rgb(233, 233, 232);
+  align-items: center;
+  text-align: center;
+  font-size: 25px;
+
+}
+
+#pellent h2 span{
+  display: block;
+  
+}
+
+#pellent button{
+  background-color: rgb(21, 207, 21);
+  border: none;
+  padding: 11px 16px;
+  border-radius: 7px;
+   margin-bottom: 30px;
+}
+
+#pellent button:hover{
+  background-color: rgb(23, 145, 23);
+}
+
+
+
+
+/* ================================================= */
+
+
+
+
+
+
+#footer {
+  background-color: rgb(58, 57, 57); 
+  color: white;
+  padding: 60px 100px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-section {
+  min-width: 200px;
+}
+
+.logo {
+  color: rgb(23, 129, 23); 
+  margin-bottom: 10px;
+}
+
+.logo-section p {
+  font-size: 14px;
+  color: white;
+  line-height: 1.6;
+}
+
+.social-icons a {
+  display: inline-block;
+  text-decoration: none;
+  margin-right: 10px;
+  color: rgb(116, 103, 103);
+  font-size: 18px;
+}
+
+.social-icons a:hover {
+  color: green;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section li {
+  margin-bottom: 10px;
+}
+
+.footer-section a {
+  color: rgb(181, 173, 173);
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-section a:hover {
+  color: rgb(26, 105, 26);
+}
+
+
+
+.email-box input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  background:gray;
+  color: white;
+  border-radius: 5px;
+}
+
+
+
+ .email-box .email {
+  border: none;
+  color: white;
+  padding: 10px 15px;
+
+ }  
